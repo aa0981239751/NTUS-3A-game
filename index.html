@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一坨3A大作｜收容區</title>
+<link rel="stylesheet" href="style.css"><script defer src="render3d.js"></script><script defer src="game.js"></script>
+</head>
+<body>
+<main>
+<canvas id="arena" width="640" height="360" aria-label="收容區第一人稱遊戲"></canvas>
+<canvas id="world3d" aria-hidden="true" hidden></canvas>
+<div id="hud" hidden><div><small>分數</small><strong id="score">0</strong></div><div><small>剩餘時間</small><strong id="time">60</strong></div><div><small>生命</small><strong id="health">100</strong></div></div>
+<div id="ammo" hidden></div><div id="feedback" hidden></div>
+<section id="overlay">
+<div class="panel">
+<p class="label">收容區</p>
+<h1 id="title">一坨3A大作</h1>
+<p id="summary">在倒數歸零前存活。擊殺延長 15 秒，連殺能回血。</p>
+<p id="best"></p>
+<button id="start">開始遊玩</button>
+<button id="home" hidden>回主選單</button>
+<p class="controls">WASD 移動 · 滑鼠瞄準／射擊 · R 換彈 · E 撿槍 · 1／2 換槍<br>滑鼠無法鎖定時，用方向鍵或按住右鍵瞄準</p>
+</div>
+</section>
+<div id="count" hidden></div>
+</main>
+</body></html>
