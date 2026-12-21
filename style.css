@@ -30,3 +30,6 @@ button{font-family:inherit}
 .hit-confirmed main::after{transform:translate(-50%,-50%) rotate(45deg)}
 
 #world3d{pointer-events:none}
+
+#title span{display:block;white-space:nowrap}
+#title{font-size:clamp(2.5rem,7vw,6.4rem)}
