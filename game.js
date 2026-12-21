@@ -42,7 +42,7 @@ function reset() {
 function menu(mode) {
   state=mode; mouseDown=false; keys.clear();
   ui.overlay.hidden=false; ui.hud.hidden=true; ui.count.hidden=true; ui.ammo.hidden=true; ui.feedback.hidden=true;
-  ui.title.textContent = mode==="result" ? "本局結束" : mode==="pause" ? "已暫停" : "一坨3A大作";
+  ui.title.textContent = mode==="result" ? "本局結束" : mode==="pause" ? "已暫停" : "倒數求生：最後六十秒";
   ui.summary.textContent = mode==="result" ? `得分 ${score} · ${health<=0?"生命耗盡":"時間到"}` : mode==="pause" ? "按下繼續遊玩即可回到收容區。" : "在倒數歸零前存活。擊殺延長 15 秒，連殺能回血。";
   ui.start.textContent = mode==="result" ? "再玩一次" : mode==="pause" ? "繼續遊玩" : "開始遊玩";
   ui.home.hidden=mode==="menu";
